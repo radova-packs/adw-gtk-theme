@@ -1,34 +1,36 @@
-# [PACKAGE_NAME] 
+# ADW GTK THEME 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/adw-gtk-theme)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+Unofficial GTK 3 port of the libadwaita theme
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | any       |   
+| Repository        | Extra       |
+| Upstream          | https://github.com/lassekongo83/adw-gtk3       |   
+| License(s)        | LGPL-2.1-only       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 125.1 KB       |   
+| Installed Sise    | 2.1 MB       |   
+| Last Buid         | 2026-04-15 07:16 UTC       |    
+| Last Updated      | 2026-05-24 09:21 UTC       |   
+| Signature Date    | 2026-05-24 09:19 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main | Make      | Optional | Check | Required               |
+|------|-----------|----------|-------|------------------------|
+| None | dart-sass | None     | None  | cosmic-settings        |
+|      | git       |          |       | cosmic-settings-daemon |
+|      | meson     |          |       |                        |
 
 
 
